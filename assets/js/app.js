@@ -110,9 +110,23 @@
   }
 
   /* Selección: { sabor, masa, sin, cantidad } (cualquiera puede faltar) */
+  function precioSabor(sabor, prod) {
+    var v = sabor && sabor.precios ? sabor.precios[prod.tarta] : null;
+    return v != null ? v : null;
+  }
   function precioDe(prod, sel) {
     if (sel && sel.cantidad && sel.cantidad.precio != null) return sel.cantidad.precio;
+    if (prod.tarta && sel && sel.sabor) return precioSabor(sel.sabor, prod);
     return prod.precio;
+  }
+  // Precio más bajo de una tarta entre sus sabores con precio
+  function precioDesde(prod) {
+    if (!prod.tarta) return prod.precio;
+    var ps = saboresDe(prod).map(function (s) { return precioSabor(s, prod); }).filter(function (v) { return v != null; });
+    return ps.length ? Math.min.apply(null, ps) : prod.precio;
+  }
+  function textoPrecio(n, prod) {
+    return formatoPrecio(n) + (prod.porUnidad ? ' c/u' : '');
   }
 
   function frasePedido(prod, sel) {
@@ -127,7 +141,7 @@
   }
 
   function preguntaDe(prod, sel) {
-    if (prod.tarta && !(sel && sel.sabor)) return '¿Me pasan los sabores disponibles y el precio?';
+    if (prod.tarta && !(sel && sel.sabor)) return precioDesde(prod) != null ? '' : '¿Me pasan los sabores disponibles y el precio?';
     if (precioDe(prod, sel) != null) return '';
     return prod.pregunta || '¿Me pasan el precio?';
   }
@@ -206,8 +220,8 @@
     }
 
     var pie = el('div', 'producto__pie');
-    var pr = precioDe(prod, null);
-    pie.appendChild(pr != null ? el('p', 'precio', (prod.cantidades ? 'Desde ' : '') + formatoPrecio(pr))
+    var pr = precioDesde(prod);
+    pie.appendChild(pr != null ? el('p', 'precio', (prod.tarta || prod.cantidades ? 'Desde ' : '') + textoPrecio(pr, prod))
                                : el('p', 'precio precio--consultar', 'Consultá el precio'));
     var btn = el('a', 'btn btn--primary', waOK ? 'Encargar' : 'Consultar');
     btn.target = '_blank'; btn.rel = 'noopener';
@@ -251,11 +265,15 @@
         if (s.detalle) notas.push(s.detalle);
         if (s.sin) notas.push('También ' + minus(s.sin.etiqueta));
         if (notas.length) txt.appendChild(el('span', 'sabor__nota', notas.join('. ')));
-        if (s.tamanos.indexOf('individual') !== -1 && tartaPorTamano.individual) {
-          txt.appendChild(el('span', 'sabor__ind', 'Individual'));
+        var ind = tartaPorTamano.individual;
+        if (s.tamanos.indexOf('individual') !== -1 && ind) {
+          var pi = precioSabor(s, ind);
+          txt.appendChild(el('span', 'sabor__ind', 'Individual' + (pi != null ? ' ' + textoPrecio(pi, ind) : '')));
         }
         li.appendChild(txt);
         var prodSabor = s.tamanos.indexOf('grande') !== -1 ? grande : tartaPorTamano[s.tamanos[0]];
+        var pg = precioSabor(s, prodSabor);
+        li.appendChild(el('span', 'sabor__precio' + (pg == null ? ' sabor__precio--consultar' : ''), pg != null ? formatoPrecio(pg) : 'A consultar'));
         var b = el('a', 'sabor__btn');
         b.textContent = waOK ? 'Encargar' : 'Consultar';
         b.appendChild(el('span', 'sr-only', ' ' + s.nombre));
@@ -322,6 +340,7 @@
   var avisoPromo = $('[data-pedido-aviso]');
   var fMsg = $('[data-pedido-mensaje]');
   var fEnviar = $('[data-pedido-enviar]');
+  var fPrecio = $('[data-pedido-precio]');
 
   var actual = null;
   var editado = false;
@@ -442,6 +461,9 @@
       if (previo.frase && previo.frase !== frase) fMsg.value = fMsg.value.replace(previo.frase, frase);
     }
     previo.fecha = fecha; previo.frase = frase;
+    var pr = precioDe(actual, sel);
+    fPrecio.hidden = pr == null;
+    fPrecio.textContent = pr == null ? '' : (actual.porUnidad ? 'Precio por unidad: ' : 'Precio: ') + formatoPrecio(pr);
     fEnviar.href = linkPedido(fMsg.value.trim() || armarMensaje(actual, sel, ''));
   }
 

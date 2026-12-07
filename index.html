@@ -27,7 +27,7 @@
   <link rel="preload" as="image" type="image/webp"
         imagesrcset="assets/img/hero-mesa-tartas-960.webp 960w, assets/img/hero-mesa-tartas-1440.webp 1440w, assets/img/hero-mesa-tartas-1860.webp 1860w"
         imagesizes="100vw" media="(min-width: 900px)">
-  <link rel="stylesheet" href="assets/css/styles.css?v=16">
+  <link rel="stylesheet" href="assets/css/styles.css?v=17">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -166,7 +166,7 @@
       <div class="wrap">
         <header class="carta__head">
           <h2 id="sabores-titulo">Menú de sabores</h2>
-          <p>Todos se hacen en tamaño grande. Los que tienen la marca <span class="sabor__ind">Individual</span> también vienen en 12&nbsp;cm.</p>
+          <p>Todos se hacen en tamaño grande, de 28&nbsp;cm. Los que tienen la marca <span class="sabor__ind">Individual</span> también vienen en 12&nbsp;cm, con su precio por unidad. Precios en pesos uruguayos.</p>
         </header>
         <div class="carta__cols" data-sabores></div>
       </div>
@@ -333,6 +333,7 @@
       </div>
 
       <div class="order__actions">
+        <p class="order__precio" data-pedido-precio aria-live="polite" hidden></p>
         <a class="btn btn--primary btn--lg btn--block" data-pedido-enviar href="#" target="_blank" rel="noopener">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
           <span data-pedido-enviar-texto>Abrir WhatsApp</span>
@@ -350,7 +351,7 @@
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
   </svg>
 
-  <script src="assets/js/catalogo.js?v=15"></script>
-  <script src="assets/js/app.js?v=10"></script>
+  <script src="assets/js/catalogo.js?v=16"></script>
+  <script src="assets/js/app.js?v=11"></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 # Referencias de datos y fotos
 
 Fuente única: el Instagram oficial [@frederikgourmet](https://www.instagram.com/frederikgourmet/), revisado el 5/12/2026: bio, 66 publicaciones y las destacadas Pastry 2026, INDIVIDUALES, TARTAS, Clientes, MENÚ, Destacada y Entrevista.
-No hay sitio web propio publicado ni precios publicados.
+No hay sitio web propio publicado. Los precios salen de la lista que envió la marca (ver «Precios»).
 
 ## Contacto y condiciones
 
@@ -13,7 +13,7 @@ No hay sitio web propio publicado ni precios publicados.
 | Envíos y retiros de lunes a sábado | Bio del perfil («Envíos y retiros de lunes a sábados»). |
 | Envío por cadetería privada | Post de Día del Padre 2026. No se usa en el sitio: el costo no está publicado. |
 
-**Pendiente (no publicado):** precios, costo de envío, punto de retiro, medios de pago y horarios.
+**Pendiente (no publicado):** costo de envío, punto de retiro, medios de pago y horarios.
 En `catalogo.js` están en `null` y el sitio muestra «Consultanos».
 
 ## Tartas
@@ -28,6 +28,25 @@ En `catalogo.js` están en `null` y el sitio muestra «Consultanos».
 | Tres masas: harina 0000, mix de semillas e integral | Destacada MENÚ y carrusel del [16/3/2025](https://www.instagram.com/p/DHRplA8J60f/). |
 | «Hechas en el día, sin conservantes, con productos de primera calidad» | [Reel de 2023](https://www.instagram.com/reel/CwIZLonArYh/) y [post de 2022](https://www.instagram.com/p/ChIvgIhpb4y/) («elaboradas en el día»). |
 | Masa crocante; se pueden porcionar y congelar | Publicaciones de 2023 y 2025 («masas crocantes que nos diferencian», «las porcionás, congelás»). |
+
+## Precios
+
+Lista de precios que envió la marca el 7/12/2026: tres placas, «Tartas gourmet», «Tartas gourmet individuales» y «Menú Fiestas». En pesos uruguayos.
+
+| Producto | Precio |
+|---|---|
+| Tartas grandes: queso azul, lomito y peras; queso brie y cebollas caramelizadas; queso azul, brócoli y almendras tostadas | $ 1.490 |
+| Tartas grandes: quiche de panceta y queso; quiche de cebolla y champiñones | $ 1.350 |
+| Tartas grandes: quiche de jamón y queso; caprese; ricotta y espinaca; calabaza grillada | $ 1.290 |
+| Tartas grandes: puerros grillados y panceta; parmigiana de berenjenas | $ 1.390 |
+| Individual de queso brie y cebollas caramelizadas | $ 380 por unidad |
+| Individuales de quiche de panceta, de cebolla y champiñones, de jamón y queso, caprese, ricotta y espinaca, y calabaza grillada | $ 350 por unidad |
+| Box 8 New York Cookies navideñas | $ 960 |
+| Box navideño 25 unidades (galletas y alfajores) | $ 980 |
+
+- La lista no da un precio por caja de individuales. El sitio muestra el precio por unidad y no calcula totales.
+- ⚠️ **Sin precio en la lista:** las tartas grandes de queso de cabra, rúcula y tomates secos, y de verduras salteadas con muzzarella. Siguen en el menú con «Consultar precio». Conviene confirmar con la marca si se siguen haciendo.
+- Las New York Cookies sueltas tampoco tienen precio en la lista.
 
 ## Dulces
 

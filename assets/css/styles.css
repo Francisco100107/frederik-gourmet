@@ -238,6 +238,8 @@ figure { margin: 0; }
   display: inline-block; font: 600 .75rem/1 var(--f-body); letter-spacing: .02em;
   color: var(--dorado); border: 1px solid rgba(201, 150, 63, .7); border-radius: 999px; padding: 4px 9px; vertical-align: .1em;
 }
+.sabor__precio { flex: none; margin-left: auto; font: 400 1.15rem/1.2 var(--f-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sabor__precio--consultar { font: 500 .85rem/1.2 var(--f-body); color: var(--crema-suave); }
 .sabor__btn {
   flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px 0 12px;
   color: var(--crema); font-weight: 600; font-size: .9rem;
@@ -376,6 +378,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
 .check input { width: 22px; height: 22px; accent-color: var(--verde); margin: 0; }
 .order [hidden] { display: none !important; }
 .order__aviso { background: var(--crema); border-left: 3px solid var(--dorado); border-radius: var(--r-ui); padding: 12px 14px; font-size: .925rem; font-weight: 500; }
+.order__precio { font: 400 1.25rem/1.2 var(--f-display); color: var(--verde); padding: 2px 0 6px; }
 .order__actions {
   display: grid; gap: 4px; margin: 4px -28px calc(-24px - env(safe-area-inset-bottom));
   padding: 14px 28px calc(12px + env(safe-area-inset-bottom));

@@ -8,6 +8,8 @@
  * Reglas:
  *  - precio: número en pesos uruguayos (ej. 1450) o null si no está publicado.
  *    Con null, la ficha muestra «Consultá el precio».
+ *    Tartas: el precio va en cada sabor, en «precios» (grande e individual).
+ *    El de las individuales es por unidad. La ficha muestra «Desde» el más bajo.
  *    Si una cantidad tiene precio propio, ponelo en esa opción.
  *  - foto: null muestra una ficha tipográfica. Cada foto debe ser del producto.
  *    Tartas y dulces: verticales 4:5. Boxes: 3:2 (formato: '3x2'), con la caja abierta.
@@ -32,7 +34,7 @@ window.FREDERIK = {
       usuario: 'frederikgourmet',
       url: 'https://www.instagram.com/frederikgourmet/'
     },
-    mensajeGeneral: 'Hola, quisiera hacer un pedido. ¿Me pasan los precios?'
+    mensajeGeneral: 'Hola, quisiera hacer un pedido.'
   },
 
   condiciones: {
@@ -95,37 +97,51 @@ window.FREDERIK = {
   ],
 
   // tamanos: 'grande' (28 cm) y/o 'individual' (12 cm).
+  // precios: en pesos, por tamaño; el de individual es por unidad. null = «Consultá el precio».
   // sin: variante opcional del sabor (la persona la marca al encargar).
   sabores: [
     { id: 'azul-lomito-peras', grupo: 'clasica', tamanos: ['grande'],
+      precios: { grande: 1490 },
       nombre: 'Queso azul, lomito y peras',
       sin: { etiqueta: 'Sin queso azul', enMensaje: 'lomito y peras, sin queso azul' } },
     { id: 'brie-cebollas', grupo: 'clasica', tamanos: ['grande', 'individual'],
+      precios: { grande: 1490, individual: 380 },
       nombre: 'Queso brie y cebollas caramelizadas' },
     { id: 'cabra-rucula', grupo: 'clasica', tamanos: ['grande'],
+      precios: { grande: null },   // PENDIENTE: no figura en la lista de precios del 7/12/2026
       nombre: 'Queso de cabra, rúcula y tomates secos',
       sin: { etiqueta: 'Sin queso de cabra', enMensaje: 'rúcula y tomates secos, sin queso de cabra' } },
     { id: 'azul-brocoli', grupo: 'clasica', tamanos: ['grande'],
+      precios: { grande: 1490 },
       nombre: 'Queso azul, brócoli y almendras tostadas' },
     { id: 'quiche-panceta', grupo: 'clasica', tamanos: ['grande', 'individual'],
+      precios: { grande: 1350, individual: 350 },
       nombre: 'Quiche de panceta y queso' },
     { id: 'quiche-cebolla', grupo: 'clasica', tamanos: ['grande', 'individual'],
+      precios: { grande: 1350, individual: 350 },
       nombre: 'Quiche de cebolla y champiñones' },
     { id: 'quiche-jamon', grupo: 'clasica', tamanos: ['grande', 'individual'],
+      precios: { grande: 1290, individual: 350 },
       nombre: 'Quiche de jamón y queso' },
     { id: 'caprese', grupo: 'clasica', tamanos: ['grande', 'individual'],
+      precios: { grande: 1290, individual: 350 },
       nombre: 'Caprese' },
 
     { id: 'puerros-panceta', grupo: 'integral', tamanos: ['grande'],
+      precios: { grande: 1390 },
       nombre: 'Puerros grillados con panceta',
       sin: { etiqueta: 'Sin panceta', enMensaje: 'puerros grillados, sin panceta' } },
     { id: 'ricotta-espinaca', grupo: 'integral', tamanos: ['grande', 'individual'],
+      precios: { grande: 1290, individual: 350 },
       nombre: 'Ricotta y espinaca' },
     { id: 'calabaza', grupo: 'integral', tamanos: ['grande', 'individual'],
+      precios: { grande: 1290, individual: 350 },
       nombre: 'Calabaza grillada' },
     { id: 'parmigiana', grupo: 'integral', tamanos: ['grande'],
+      precios: { grande: 1390 },
       nombre: 'Parmigiana de berenjenas' },
     { id: 'verduras-salteadas', grupo: 'integral', tamanos: ['grande'],
+      precios: { grande: null },   // PENDIENTE: no figura en la lista de precios del 7/12/2026
       nombre: 'Verduras salteadas con muzzarella',
       detalle: 'Cebolla, morrón, zanahoria y puerro' }
   ],
@@ -159,6 +175,7 @@ window.FREDERIK = {
       medida: '12 cm de diámetro',
       descripcion: 'Se venden de a 3 del mismo sabor, en cajas de 3, 6 o 9 unidades.',
       precio: null,
+      porUnidad: true,                 // el precio de cada sabor es por unidad
       cantidades: {
         nombre: 'Cantidad',
         ayuda: 'Van de a 3 del mismo sabor. Si querés combinar sabores, contanos en el mensaje.',
@@ -198,7 +215,7 @@ window.FREDERIK = {
       enMensaje: 'el Box Galletas y Alfajores (25 unidades)',
       medida: '25 unidades',
       descripcion: 'Surtido artesanal de galletas y alfajores decorados para las Fiestas.',
-      precio: null,
+      precio: 980,
       cantidades: null,
       foto: {
         archivo: 'box-galletas-alfajores-3x2',
@@ -215,7 +232,7 @@ window.FREDERIK = {
       enMensaje: 'el Box Cookies Navideñas (8 unidades)',
       medida: '8 unidades',
       descripcion: 'New York Cookies XL en edición especial de Fiestas.',
-      precio: null,
+      precio: 960,
       cantidades: null,
       foto: {
         archivo: 'box-cookies-navidenas-3x2',

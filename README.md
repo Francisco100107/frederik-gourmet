@@ -40,13 +40,13 @@ Todo el contenido comercial está en **`assets/js/catalogo.js`**:
 |---|---|
 | WhatsApp, Instagram, mensaje general | `contacto` |
 | Anticipación, zonas, días, retiro, costo de envío, medios de pago, horarios | `condiciones` (lo que esté en `null` se muestra como «Consultanos») |
-| Sabores de tartas y en qué tamaños vienen | `sabores` (`tamanos: ['grande', 'individual']`) |
+| Sabores de tartas, en qué tamaños vienen y sus precios | `sabores` (`tamanos` y `precios`) |
 | Masas y qué sabores van en cada una | `masas` y `gruposDeMasa` |
 | Fichas del catálogo: nombre, medida, descripción, precio, foto | `productos` |
 | Cantidades de las individuales (cajas de 3, 6 o 9) y su precio | `productos` → `tarta-individual` → `cantidades` |
 | Promos con fecha, como los boxes navideños | `promociones` (se ocultan solas cuando pasa la fecha `hasta`) |
 
-- **Precios:** cambiá `precio: null` por el número, por ejemplo `precio: 1450`. En las individuales, ponelo en cada cantidad.
+- **Precios:** en las tartas, cada sabor tiene `precios: { grande: 1490, individual: 380 }`. El de las individuales es por unidad. La ficha muestra «Desde» el más bajo. En los demás productos, cambiá `precio: null` por el número, por ejemplo `precio: 960`.
 - **Fotos:** van en `assets/img/` como `nombre-480.webp`, `nombre-800.webp` y `nombre-1000.webp`, verticales 4:5 para tartas y dulces. En el producto, poné `foto.archivo: 'nombre'`. Los boxes usan fotos 3:2 de la caja abierta (`formato: '3x2'`).
 - **Si cambia el WhatsApp:** actualizá también los `href` de respaldo en `index.html`. Con `verificado: false`, todos los botones pasan a Instagram.
 
