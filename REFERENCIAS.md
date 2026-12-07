@@ -20,9 +20,8 @@ En `catalogo.js` están en `null` y el sitio muestra «Consultanos».
 
 | Dato | Fuente |
 |---|---|
-| Menú de sabores y en qué masa va cada uno | Destacada **MENÚ** (placas de diciembre de 2022). Es la carta más completa publicada y sigue fijada en el perfil. ⚠️ Conviene que la marca confirme que todos los sabores siguen vigentes. |
-| Opción sin queso azul, sin queso de cabra y sin panceta | Destacada MENÚ. |
-| Verduras salteadas con muzzarella (cebolla, morrón, zanahoria y puerro) en masa integral | [Post del 21/9/2023](https://www.instagram.com/p/CxeJGzTgN-W/) («nueva incorporación a nuestro menú»). No dice si viene individual: en el sitio figura solo grande. |
+| Menú de sabores y en qué masa va cada uno | Destacada **MENÚ** (placas de diciembre de 2022). Es la carta más completa publicada y sigue fijada en el perfil. Los sabores del sitio coinciden con la lista de precios del 7/12/2026. |
+| Opción sin queso azul y sin panceta | Destacada MENÚ. |
 | Tarta grande de 28 cm | Destacada MENÚ y posts de Día del Padre 2026 («tartas de 28 cm o individuales»). |
 | Individuales de 12 cm: 7 sabores, de a 3 del mismo sabor, cajas de 3, 6 o 9 | [Post del 23/1/2023](https://www.instagram.com/p/CnxpDUYJZ1b/). Sabores confirmados en los posts del [4/10/2023](https://www.instagram.com/p/Cx-i2L5gkGd/) y del [24/10/2023](https://www.instagram.com/p/CyyarVVg93b/), y en la destacada INDIVIDUALES. |
 | Tres masas: harina 0000, mix de semillas e integral | Destacada MENÚ y carrusel del [16/3/2025](https://www.instagram.com/p/DHRplA8J60f/). |
@@ -45,7 +44,7 @@ Lista de precios que envió la marca el 7/12/2026: tres placas, «Tartas gourmet
 | Box navideño 25 unidades (galletas y alfajores) | $ 980 |
 
 - La lista no da un precio por caja de individuales. El sitio muestra el precio por unidad y no calcula totales.
-- ⚠️ **Sin precio en la lista:** las tartas grandes de queso de cabra, rúcula y tomates secos, y de verduras salteadas con muzzarella. Siguen en el menú con «Consultar precio». Conviene confirmar con la marca si se siguen haciendo.
+- **Sacados del menú (7/12/2026):** las tartas de queso de cabra, rúcula y tomates secos, y de verduras salteadas con muzzarella. No figuraban en la lista de precios y la marca confirmó que ya no se hacen.
 - Las New York Cookies sueltas tampoco tienen precio en la lista.
 
 ## Dulces

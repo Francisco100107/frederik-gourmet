@@ -107,10 +107,6 @@ window.FREDERIK = {
     { id: 'brie-cebollas', grupo: 'clasica', tamanos: ['grande', 'individual'],
       precios: { grande: 1490, individual: 380 },
       nombre: 'Queso brie y cebollas caramelizadas' },
-    { id: 'cabra-rucula', grupo: 'clasica', tamanos: ['grande'],
-      precios: { grande: null },   // PENDIENTE: no figura en la lista de precios del 7/12/2026
-      nombre: 'Queso de cabra, rúcula y tomates secos',
-      sin: { etiqueta: 'Sin queso de cabra', enMensaje: 'rúcula y tomates secos, sin queso de cabra' } },
     { id: 'azul-brocoli', grupo: 'clasica', tamanos: ['grande'],
       precios: { grande: 1490 },
       nombre: 'Queso azul, brócoli y almendras tostadas' },
@@ -139,11 +135,7 @@ window.FREDERIK = {
       nombre: 'Calabaza grillada' },
     { id: 'parmigiana', grupo: 'integral', tamanos: ['grande'],
       precios: { grande: 1390 },
-      nombre: 'Parmigiana de berenjenas' },
-    { id: 'verduras-salteadas', grupo: 'integral', tamanos: ['grande'],
-      precios: { grande: null },   // PENDIENTE: no figura en la lista de precios del 7/12/2026
-      nombre: 'Verduras salteadas con muzzarella',
-      detalle: 'Cebolla, morrón, zanahoria y puerro' }
+      nombre: 'Parmigiana de berenjenas' }
   ],
 
   /* ---------- Productos (fichas del catálogo) ---------- */
