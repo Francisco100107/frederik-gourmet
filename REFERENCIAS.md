@@ -13,8 +13,8 @@ No hay sitio web propio publicado. Los precios salen de la lista que envió la m
 | Envíos y retiros de lunes a sábado | Bio del perfil («Envíos y retiros de lunes a sábados»). |
 | Envío por cadetería privada | Post de Día del Padre 2026. No se usa en el sitio: el costo no está publicado. |
 
-**Pendiente (no publicado):** costo de envío, punto de retiro, medios de pago y horarios.
-En `catalogo.js` están en `null` y el sitio muestra «Consultanos».
+**Pendiente (no publicado):** costo de envío por zona, zona de retiro, medios de pago y horarios.
+En `catalogo.js` están vacíos y marcados `TODO`. El sitio muestra «Consultanos» o no muestra el dato.
 
 ## Tartas
 
@@ -43,9 +43,10 @@ Lista de precios que envió la marca el 7/12/2026: tres placas, «Tartas gourmet
 | Box 8 New York Cookies navideñas | $ 960 |
 | Box navideño 25 unidades (galletas y alfajores) | $ 980 |
 
-- La lista no da un precio por caja de individuales. El sitio muestra el precio por unidad y no calcula totales.
+- La lista no da un precio por caja de individuales. El sitio muestra el precio por unidad y calcula la caja como unidad × 3 (y × 6 o × 9 en el pedido). Conviene confirmar con la marca que no hay descuento por caja.
 - **Sacados del menú (7/12/2026):** las tartas de queso de cabra, rúcula y tomates secos, y de verduras salteadas con muzzarella. No figuraban en la lista de precios y la marca confirmó que ya no se hacen.
 - Las New York Cookies sueltas tampoco tienen precio en la lista.
+- Tampoco dice si la masa de mix de semillas cuesta lo mismo que la de harina 0000 (`precioMixSemillas`).
 
 ## Dulces
 
@@ -74,7 +75,7 @@ Todas son fotos de la marca. Las de producto muestran el producto que ilustran.
 | `masa-0000-foto-*`, `masa-semillas-foto-*`, `masa-integral-foto-*` | Fotos que editó y envió la marca (7/12/2026), a partir de las placas del [carrusel del 16/3/2025](https://www.instagram.com/p/DHRplA8J60f/), sin el logo, el marco ni el texto. |
 | `ig-chimenea-*` | [Post del 6/7/2026](https://www.instagram.com/p/Dad2AKbiQI1/), primera foto: tarta entera junto a la chimenea. |
 | `ig-cocineras-*`, `ig-sirviendo-*` | Carrusel de junio de 2022 del perfil: dos integrantes de la marca detrás de la mesa con tartas, y una de ellas apoyando una tarta. |
-| `logo-verde.png`, `logo-crema.png`, `favicon.png` | Logo extraído de la primera placa del mismo post. |
+| `logo-verde.webp`, `logo-crema.webp`, `favicon.png` | Logo extraído de la primera placa del mismo post. Los logos están en WebP sin pérdida. No se pasaron a SVG: la textura gastada del trazo se perdería al vectorizar. |
 | `og-frederik.jpg` | Imagen para compartir el enlace: tarta cortada junto a la chimenea, del [post del 6/7/2026](https://www.instagram.com/p/Dad2AKbiQI1/). |
 
 **Mejora de calidad:** las fotos sacadas del Instagram (boxes, `ig-*` y `og-frederik.jpg`) pasaron por Real-ESRGAN x4plus, un modelo de IA que corre en la computadora sin subir las fotos a ningún servicio. Solo aumenta la nitidez y la resolución: no agrega ni quita nada, y el color se iguala al de la foto original. El resultado se mezcla con un 25 % de la foto original para conservar su textura real. Las fotos que envió la marca se usan como llegaron, solo recortadas y achicadas.
@@ -83,5 +84,7 @@ Todas son fotos de la marca. Las de producto muestran el producto que ilustran.
 
 ## Sin publicar en el sitio
 
-- **Opiniones:** la destacada «Clientes» solo tiene reposteos de historias de clientes, sin textos que se puedan citar con nombre y permiso. Por eso no hay sección de opiniones.
+- **Reseñas y prensa:** la destacada «Clientes» solo tiene reposteos de historias, sin textos que se puedan citar con nombre y permiso. La sección existe pero está vacía (`resenas` y `prensa` en `catalogo.js`) y no aparece hasta cargar reseñas reales.
+- **Preguntas frecuentes:** recalentar, congelar, alérgenos y sin TACC. No hay respuestas publicadas; la sección no aparece hasta completarlas.
+- **Porciones de la tarta grande y etiqueta vegetariana:** pendientes de confirmar con la marca.
 - **Nosotras:** la destacada «Entrevista» y los posts de junio de 2022 muestran a las fundadoras, pero no hay textos de presentación publicados. Sección pendiente de contenido de la marca.

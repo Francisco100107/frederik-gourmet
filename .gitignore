@@ -4,3 +4,5 @@
 CLAUDE.md
 _deploy/
 fotos-para-editar/
+dist/
+node_modules/

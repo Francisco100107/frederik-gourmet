@@ -1,0 +1,9 @@
+# Lo que no se sube a Vercel (el build arma dist/ con lo publicable)
+.claude/
+CLAUDE.md
+fotos-para-editar/
+_deploy/
+dist/
+node_modules/
+.env*
+*.md

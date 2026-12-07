@@ -1,0 +1,12 @@
+{
+  "name": "frederik-gourmet",
+  "private": true,
+  "description": "Sitio de Frederik Gourmet: catálogo de tartas y pedidos por WhatsApp.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -9,13 +9,15 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Frederik Gourmet · Tartas gourmet, hechas en casa">
   <meta property="og:description" content="Tartas saladas grandes e individuales. Pedidos por WhatsApp con 48 h de anticipación.">
+  <meta property="og:locale" content="es_UY">
+  <!-- build:head -->
+  <link rel="canonical" href="https://frederik-gourmet.vercel.app/">
   <meta property="og:url" content="https://frederik-gourmet.vercel.app/">
   <meta property="og:image" content="https://frederik-gourmet.vercel.app/assets/img/og-frederik.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:locale" content="es_UY">
-  <link rel="canonical" href="https://frederik-gourmet.vercel.app/">
+  <!-- /build:head -->
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,8 +28,8 @@
         imagesizes="100vw" media="(max-width: 899px)">
   <link rel="preload" as="image" type="image/webp"
         imagesrcset="assets/img/hero-mesa-tartas-960.webp 960w, assets/img/hero-mesa-tartas-1440.webp 1440w, assets/img/hero-mesa-tartas-1860.webp 1860w"
-        imagesizes="100vw" media="(min-width: 900px)">
-  <link rel="stylesheet" href="assets/css/styles.css?v=18">
+        imagesizes="130vw" media="(min-width: 900px)">
+  <link rel="stylesheet" href="assets/css/styles.css?v=19">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -43,7 +45,7 @@
   <header class="header" id="inicio">
     <div class="header__inner wrap">
       <a class="header__logo" href="#inicio" aria-label="Frederik Gourmet, ir al inicio">
-        <img src="assets/img/logo-verde.png" width="180" height="78" alt="Frederik Gourmet">
+        <img src="assets/img/logo-verde.webp" width="180" height="78" alt="Frederik Gourmet">
       </a>
 
       <nav class="nav" aria-label="Secciones">
@@ -58,11 +60,12 @@
       </nav>
 
       <div class="header__actions">
-        <a class="btn btn--primary btn--header" data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+        <a class="btn btn--primary btn--header" data-pedido="general" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
           <span class="only-wide">Pedir por WhatsApp</span><span class="only-narrow">Pedir<span class="sr-only"> por WhatsApp</span></span>
         </a>
-        <button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="menu-movil" data-abrir-menu>
+        <!-- Sin JavaScript el menú no abre: el botón aparece recién cuando app.js lo activa -->
+        <button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="menu-movil" aria-expanded="false" data-abrir-menu hidden>
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-menu"/></svg>
           <span class="sr-only">Abrir navegación</span>
         </button>
@@ -83,7 +86,7 @@
         <li><a data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </nav>
-    <a class="btn btn--primary btn--block" data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+    <a class="btn btn--primary btn--block" data-pedido="general" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener">
       <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
       Pedir por WhatsApp
     </a>
@@ -91,27 +94,27 @@
   </dialog>
 
   <main id="contenido">
-    <!-- 1. Primera pantalla: la mesa con tartas y cookies a todo lo ancho, con la marca encima -->
+    <!-- 1. Primera pantalla: la mesa con tartas y cookies, con el título encima -->
     <section class="hero" aria-labelledby="hero-titulo">
       <figure class="hero__media">
         <picture>
           <source media="(max-width: 899px)" type="image/webp"
                   srcset="assets/img/hero-mesa-tartas-4x3-640.webp 640w, assets/img/hero-mesa-tartas-4x3-960.webp 960w, assets/img/hero-mesa-tartas-4x3-1128.webp 1128w"
                   sizes="100vw">
+          <!-- sizes 130vw: en escritorio la foto se recorta con cover y se muestra más ancha que la pantalla -->
           <img src="assets/img/hero-mesa-tartas-1440.webp"
                srcset="assets/img/hero-mesa-tartas-960.webp 960w, assets/img/hero-mesa-tartas-1440.webp 1440w, assets/img/hero-mesa-tartas-1860.webp 1860w"
-               sizes="100vw" width="1860" height="846" fetchpriority="high"
+               sizes="130vw" width="1860" height="846" fetchpriority="high"
                alt="Tartas de Frederik Gourmet sobre una mesa de madera: adelante, una grande de queso azul, brócoli y almendras; al lado, individuales caprese y de cebollas caramelizadas, y un plato de cookies.">
         </picture>
       </figure>
       <div class="hero__inner wrap">
         <div class="hero__text">
-          <img class="hero__logo" src="assets/img/logo-crema.png" width="180" height="78" alt="Frederik Gourmet">
           <h1 id="hero-titulo"><span>Tartas gourmet,</span> <span class="hero__trazo">hechas en casa.</span></h1>
           <p class="hero__lead">Grandes para compartir o individuales, en masa de harina 0000, mix de semillas o integral. Encargá la tuya por WhatsApp.</p>
           <div class="hero__ctas">
             <a class="btn btn--crema btn--lg" href="#tartas">Ver el menú</a>
-            <a class="btn btn--claro btn--lg" data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+            <a class="btn btn--claro btn--lg" data-pedido="general" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
               Pedir por WhatsApp
             </a>
@@ -127,20 +130,20 @@
         <ul class="masas__lista">
           <li>
             <figure>
-              <img src="assets/img/masa-0000-foto-480.webp" srcset="assets/img/masa-0000-foto-480.webp 480w, assets/img/masa-0000-foto-800.webp 800w, assets/img/masa-0000-foto-1200.webp 1200w" sizes="(min-width: 680px) 31vw, 100vw" width="800" height="800" loading="lazy" alt="Tarta caprese en masa de harina 0000, con tomates cherry y albahaca.">
-              <figcaption><a class="masas__link" href="#sabores"><strong>Harina 0000</strong><span data-masa-sabores="0000"></span></a></figcaption>
+              <img src="assets/img/masa-0000-foto-480.webp" srcset="assets/img/masa-0000-foto-480.webp 480w, assets/img/masa-0000-foto-800.webp 800w, assets/img/masa-0000-foto-1200.webp 1200w" sizes="(min-width: 1248px) 381px, (min-width: 900px) 31vw, 30vw" width="800" height="800" loading="lazy" alt="Tarta caprese en masa de harina 0000, con tomates cherry y albahaca.">
+              <figcaption><a class="masas__link" href="#sabores"><strong>Harina 0000</strong><span data-masa-sabores="0000">7 sabores</span></a></figcaption>
             </figure>
           </li>
           <li>
             <figure>
-              <img src="assets/img/masa-semillas-foto-480.webp" srcset="assets/img/masa-semillas-foto-480.webp 480w, assets/img/masa-semillas-foto-800.webp 800w, assets/img/masa-semillas-foto-1200.webp 1200w" sizes="(min-width: 680px) 31vw, 100vw" width="800" height="800" loading="lazy" alt="Tarta en masa de mix de semillas, con queso fundido y cebollas caramelizadas.">
-              <figcaption><a class="masas__link" href="#sabores"><strong>Mix de semillas</strong><span data-masa-sabores="semillas"></span></a></figcaption>
+              <img src="assets/img/masa-semillas-foto-480.webp" srcset="assets/img/masa-semillas-foto-480.webp 480w, assets/img/masa-semillas-foto-800.webp 800w, assets/img/masa-semillas-foto-1200.webp 1200w" sizes="(min-width: 1248px) 381px, (min-width: 900px) 31vw, 30vw" width="800" height="800" loading="lazy" alt="Tarta en masa de mix de semillas, con queso fundido y cebollas caramelizadas.">
+              <figcaption><a class="masas__link" href="#sabores"><strong>Mix de semillas</strong><span data-masa-sabores="semillas">7 sabores</span></a></figcaption>
             </figure>
           </li>
           <li>
             <figure>
-              <img src="assets/img/masa-integral-foto-480.webp" srcset="assets/img/masa-integral-foto-480.webp 480w, assets/img/masa-integral-foto-800.webp 800w, assets/img/masa-integral-foto-1200.webp 1200w" sizes="(min-width: 680px) 31vw, 100vw" width="800" height="800" loading="lazy" alt="Tarta en masa integral, de borde alto, con relleno de espinaca y queso gratinado.">
-              <figcaption><a class="masas__link" href="#sabores"><strong>Integral</strong><span data-masa-sabores="integral"></span></a></figcaption>
+              <img src="assets/img/masa-integral-foto-480.webp" srcset="assets/img/masa-integral-foto-480.webp 480w, assets/img/masa-integral-foto-800.webp 800w, assets/img/masa-integral-foto-1200.webp 1200w" sizes="(min-width: 1248px) 381px, (min-width: 900px) 31vw, 30vw" width="800" height="800" loading="lazy" alt="Tarta en masa integral, de borde alto, con relleno de espinaca y queso gratinado.">
+              <figcaption><a class="masas__link" href="#sabores"><strong>Integral</strong><span data-masa-sabores="integral">4 sabores</span></a></figcaption>
             </figure>
           </li>
         </ul>
@@ -148,50 +151,227 @@
     </section>
 
     <!-- 3. Catálogo: tartas -->
-    <section class="section catalog" id="tartas" aria-labelledby="tartas-titulo" data-seccion-categoria="tartas">
+    <section class="section catalog" id="tartas" aria-labelledby="tartas-titulo">
       <div class="wrap">
+        <!-- build:tartas -->
         <header class="section__head">
-          <h2 id="tartas-titulo" data-cat-titulo="tartas">Tartas saladas gourmet</h2>
-          <p class="section__lead" data-cat-bajada="tartas"></p>
+          <h2 id="tartas-titulo">Tartas saladas gourmet</h2>
+          <p class="section__lead">Hechas en el día, sin conservantes y con productos de primera calidad. Elegí el tamaño, el sabor y la masa.</p>
         </header>
-        <div class="productos productos--tartas" data-categoria="tartas"></div>
-        <noscript>
-          <p class="noscript">Para ver el menú completo, escribinos por WhatsApp al 099 230 778 o visitá nuestro <a href="https://www.instagram.com/frederikgourmet/">Instagram</a>.</p>
-        </noscript>
+        <div class="productos productos--tartas">
+          <article class="producto" id="producto-tarta-grande">
+            <div class="producto__media"><img src="assets/img/tartas-grandes-mesa-480.webp" srcset="assets/img/tartas-grandes-mesa-480.webp 480w, assets/img/tartas-grandes-mesa-800.webp 800w, assets/img/tartas-grandes-mesa-1000.webp 1000w" sizes="(min-width: 1160px) 540px, (min-width: 680px) 46vw, 100vw" width="800" height="1000" loading="lazy" decoding="async" alt="Tartas saladas grandes de Frederik Gourmet sobre una mesa de madera, de borde alto. Adelante, una de queso azul, brócoli y almendras tostadas; alrededor, una caprese y una de espinaca en masa integral."></div>
+            <div class="producto__info">
+              <h3 class="producto__nombre">Tarta grande</h3>
+              <p class="producto__medida">28 cm de diámetro</p>
+              <p class="producto__desc">Alta y de masa crocante, para la mesa familiar o una reunión. Se puede porcionar y congelar.</p>
+              <p class="producto__sabores"><a class="tap" href="#sabores">11 sabores</a> en masa de harina 0000, mix de semillas o integral</p>
+              <div class="producto__pie">
+                <div class="producto__precios"><p class="precio">Desde $ 1.290</p></div>
+                <a class="btn btn--primary" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm).%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" aria-label="Encargar Tarta grande">Encargar</a>
+              </div>
+            </div>
+          </article>
+          <article class="producto" id="producto-tarta-individual">
+            <div class="producto__media"><img src="assets/img/tartas-individuales-papel-480.webp" srcset="assets/img/tartas-individuales-papel-480.webp 480w, assets/img/tartas-individuales-papel-800.webp 800w, assets/img/tartas-individuales-papel-1000.webp 1000w" sizes="(min-width: 1160px) 540px, (min-width: 680px) 46vw, 100vw" width="800" height="1000" loading="lazy" decoding="async" alt="Seis tartas individuales de Frederik Gourmet sobre papel manteca: caprese, de cebollas caramelizadas y dos en masa integral."></div>
+            <div class="producto__info">
+              <h3 class="producto__nombre">Tartas individuales</h3>
+              <p class="producto__medida">12 cm de diámetro</p>
+              <p class="producto__desc">Se venden de a 3 del mismo sabor, en cajas de 3, 6 o 9 unidades.</p>
+              <p class="producto__sabores"><a class="tap" href="#sabores">7 sabores</a> en masa de harina 0000, mix de semillas o integral</p>
+              <div class="producto__pie">
+                <div class="producto__precios"><p class="precio">Desde $ 350 c/u</p><p class="precio__caja">Caja de 3: desde $ 1.050</p></div>
+                <a class="btn btn--primary" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20tartas%20individuales%20(12%20cm).%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-individual" aria-label="Encargar Tartas individuales">Encargar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <!-- /build:tartas -->
       </div>
     </section>
 
     <!-- 4. Menú de sabores (sección verde) -->
-    <section class="carta catalog" id="sabores" aria-labelledby="sabores-titulo" hidden>
+    <!-- build:sabores -->
+    <section class="carta catalog" id="sabores" aria-labelledby="sabores-titulo">
       <div class="wrap">
         <header class="carta__head">
           <h2 id="sabores-titulo">Menú de sabores</h2>
-          <p>Todos se hacen en tamaño grande, de 28&nbsp;cm. Los que tienen la marca <span class="sabor__ind">Individual</span> también vienen en 12&nbsp;cm, con su precio por unidad. Precios en pesos uruguayos.</p>
+          <p>Todos se hacen en tamaño grande, de 28&nbsp;cm. Los que tienen la marca <span class="sabor__ind">Individual</span> también vienen en 12&nbsp;cm, con su precio por unidad y el de la caja de 3. Precios en pesos uruguayos.</p>
         </header>
-        <div class="carta__cols" data-sabores></div>
+        <div class="carta__cols">
+          <section class="carta__grupo" aria-labelledby="grupo-clasica">
+            <h3 id="grupo-clasica">En masa de harina 0000 o mix de semillas</h3>
+            <ul class="carta__lista">
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Queso azul, lomito y peras</span>
+                  <span class="sabor__nota">También sin queso azul</span>
+                </div>
+                <span class="sabor__precio">$ 1.490</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20queso%20azul%2C%20lomito%20y%20peras%2C%20en%20masa%20de%20harina%200000.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="azul-lomito-peras">Encargar<span class="sr-only"> Queso azul, lomito y peras</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Queso brie y cebollas caramelizadas</span>
+                  <span class="sabor__ind">Individual $ 380 c/u</span>
+                  <span class="sabor__caja">Caja de 3: $ 1.140</span>
+                </div>
+                <span class="sabor__precio">$ 1.490</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20queso%20brie%20y%20cebollas%20caramelizadas%2C%20en%20masa%20de%20harina%200000.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="brie-cebollas">Encargar<span class="sr-only"> Queso brie y cebollas caramelizadas</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Queso azul, brócoli y almendras tostadas</span>
+                </div>
+                <span class="sabor__precio">$ 1.490</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20queso%20azul%2C%20br%C3%B3coli%20y%20almendras%20tostadas%2C%20en%20masa%20de%20harina%200000.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="azul-brocoli">Encargar<span class="sr-only"> Queso azul, brócoli y almendras tostadas</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Quiche de panceta y queso</span>
+                  <span class="sabor__ind">Individual $ 350 c/u</span>
+                  <span class="sabor__caja">Caja de 3: $ 1.050</span>
+                </div>
+                <span class="sabor__precio">$ 1.350</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20quiche%20de%20panceta%20y%20queso%2C%20en%20masa%20de%20harina%200000.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="quiche-panceta">Encargar<span class="sr-only"> Quiche de panceta y queso</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Quiche de cebolla y champiñones</span>
+                  <span class="sabor__ind">Individual $ 350 c/u</span>
+                  <span class="sabor__caja">Caja de 3: $ 1.050</span>
+                </div>
+                <span class="sabor__precio">$ 1.350</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20quiche%20de%20cebolla%20y%20champi%C3%B1ones%2C%20en%20masa%20de%20harina%200000.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="quiche-cebolla">Encargar<span class="sr-only"> Quiche de cebolla y champiñones</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Quiche de jamón y queso</span>
+                  <span class="sabor__ind">Individual $ 350 c/u</span>
+                  <span class="sabor__caja">Caja de 3: $ 1.050</span>
+                </div>
+                <span class="sabor__precio">$ 1.290</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20quiche%20de%20jam%C3%B3n%20y%20queso%2C%20en%20masa%20de%20harina%200000.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="quiche-jamon">Encargar<span class="sr-only"> Quiche de jamón y queso</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Caprese</span>
+                  <span class="sabor__ind">Individual $ 350 c/u</span>
+                  <span class="sabor__caja">Caja de 3: $ 1.050</span>
+                </div>
+                <span class="sabor__precio">$ 1.290</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20caprese%2C%20en%20masa%20de%20harina%200000.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="caprese">Encargar<span class="sr-only"> Caprese</span></a>
+              </li>
+            </ul>
+          </section>
+          <section class="carta__grupo" aria-labelledby="grupo-integral">
+            <h3 id="grupo-integral">En masa integral</h3>
+            <ul class="carta__lista">
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Puerros grillados con panceta</span>
+                  <span class="sabor__nota">También sin panceta</span>
+                </div>
+                <span class="sabor__precio">$ 1.390</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20puerros%20grillados%20con%20panceta%2C%20en%20masa%20integral.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="puerros-panceta">Encargar<span class="sr-only"> Puerros grillados con panceta</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Ricotta y espinaca</span>
+                  <span class="sabor__ind">Individual $ 350 c/u</span>
+                  <span class="sabor__caja">Caja de 3: $ 1.050</span>
+                </div>
+                <span class="sabor__precio">$ 1.290</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20ricotta%20y%20espinaca%2C%20en%20masa%20integral.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="ricotta-espinaca">Encargar<span class="sr-only"> Ricotta y espinaca</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Calabaza grillada</span>
+                  <span class="sabor__ind">Individual $ 350 c/u</span>
+                  <span class="sabor__caja">Caja de 3: $ 1.050</span>
+                </div>
+                <span class="sabor__precio">$ 1.290</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20calabaza%20grillada%2C%20en%20masa%20integral.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="calabaza">Encargar<span class="sr-only"> Calabaza grillada</span></a>
+              </li>
+              <li class="sabor">
+                <div class="sabor__txt">
+                  <span class="sabor__nombre">Parmigiana de berenjenas</span>
+                </div>
+                <span class="sabor__precio">$ 1.390</span>
+                <a class="sabor__btn" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20una%20tarta%20grande%20(28%20cm)%20de%20parmigiana%20de%20berenjenas%2C%20en%20masa%20integral.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F" target="_blank" rel="noopener" data-encargar="tarta-grande" data-sabor="parmigiana">Encargar<span class="sr-only"> Parmigiana de berenjenas</span></a>
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
     </section>
+    <!-- /build:sabores -->
 
     <!-- 5. Dulces -->
-    <section class="section catalog dulces" id="dulces" aria-labelledby="dulces-titulo" data-seccion-categoria="dulces">
+    <!-- build:dulces -->
+    <section class="section catalog dulces" id="dulces" aria-labelledby="dulces-titulo">
       <div class="wrap">
-        <h2 class="sr-only" id="dulces-titulo" data-cat-titulo="dulces">Algo dulce</h2>
-        <div class="productos productos--dulces" data-categoria="dulces"></div>
+        <h2 class="sr-only" id="dulces-titulo">Algo dulce</h2>
+        <div class="productos productos--dulces">
+          <article class="producto" id="producto-new-york-cookies">
+            <div class="producto__media"><img src="assets/img/new-york-cookies-plato-480.webp" srcset="assets/img/new-york-cookies-plato-480.webp 480w, assets/img/new-york-cookies-plato-800.webp 800w, assets/img/new-york-cookies-plato-1000.webp 1000w" sizes="(min-width: 1160px) 540px, (min-width: 680px) 46vw, 100vw" width="800" height="1000" loading="lazy" decoding="async" alt="New York Cookies de Frederik Gourmet sobre un plato celeste: grandes, doradas y con trozos de chocolate."></div>
+            <div class="producto__info">
+              <h3 class="producto__nombre">New York Cookies</h3>
+              <p class="producto__desc">Crocantes por fuera y húmedas por dentro, con chocolate belga y nueces.</p>
+              <div class="producto__pie">
+                <div class="producto__precios"><p class="precio precio--consultar">Consultá el precio</p></div>
+                <a class="btn btn--primary" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20New%20York%20Cookies.%20%C2%BFQu%C3%A9%20fechas%20tienen%20disponibles%3F%20%C2%BFMe%20pasan%20el%20precio%20y%20las%20cantidades%20disponibles%3F" target="_blank" rel="noopener" data-encargar="new-york-cookies" aria-label="Encargar New York Cookies">Encargar</a>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
+    <!-- /build:dulces -->
 
     <!-- 6. Promoción vigente + boxes (sección verde) -->
-    <section class="section promo" id="navidad" aria-labelledby="navidad-titulo" data-promo="navidad-2026" hidden>
+    <!-- build:promo -->
+    <section class="section promo" id="navidad" aria-labelledby="navidad-titulo" data-promo="navidad-2026">
       <div class="wrap">
         <div class="promo__head">
-          <p class="promo__etiqueta" data-promo-etiqueta></p>
-          <h2 id="navidad-titulo" data-promo-titulo></h2>
-          <p class="promo__lead" data-promo-bajada></p>
-          <ul class="promo__conds" data-promo-condiciones></ul>
+          <p class="promo__etiqueta">Navidad 2026</p>
+          <h2 id="navidad-titulo">Boxes navideños para regalar y compartir</h2>
+          <p class="promo__lead">El menú de las Fiestas suma dos boxes dulces a nuestras tartas saladas grandes e individuales.</p>
+          <ul class="promo__conds">
+            <li>Agendamos pedidos hasta el 17/12 inclusive</li>
+            <li>Entregas para el 24/12</li>
+            <li>Cupos limitados</li>
+          </ul>
         </div>
-        <div class="boxes" data-categoria="boxes"></div>
+        <div class="boxes">
+          <article class="producto" id="producto-box-galletas-alfajores" data-promo="navidad-2026">
+            <div class="producto__media"><img src="assets/img/box-galletas-alfajores-3x2-640.webp" srcset="assets/img/box-galletas-alfajores-3x2-640.webp 640w, assets/img/box-galletas-alfajores-3x2-1000.webp 1000w, assets/img/box-galletas-alfajores-3x2-1400.webp 1400w" sizes="(min-width: 900px) 600px, 100vw" width="1000" height="667" loading="lazy" decoding="async" alt="Box Galletas y Alfajores abierto: galletas con baño de chocolate, pistachos y granas navideñas, junto a la caja roja con moño."></div>
+            <div class="producto__info">
+              <h3 class="producto__nombre">Box Galletas y Alfajores</h3>
+              <p class="producto__medida">25 unidades</p>
+              <p class="producto__desc">Surtido artesanal de galletas y alfajores decorados para las Fiestas.</p>
+              <div class="producto__pie">
+                <div class="producto__precios"><p class="precio">$ 980</p></div>
+                <a class="btn btn--primary" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20el%20Box%20Galletas%20y%20Alfajores%20(25%20unidades).%20Es%20para%20el%2024%2F12.%20%C2%BFLes%20queda%20cupo%3F" target="_blank" rel="noopener" data-encargar="box-galletas-alfajores" aria-label="Encargar Box Galletas y Alfajores">Encargar</a>
+              </div>
+            </div>
+          </article>
+          <article class="producto" id="producto-box-cookies-navidenas" data-promo="navidad-2026">
+            <div class="producto__media"><img src="assets/img/box-cookies-navidenas-3x2-640.webp" srcset="assets/img/box-cookies-navidenas-3x2-640.webp 640w, assets/img/box-cookies-navidenas-3x2-1000.webp 1000w, assets/img/box-cookies-navidenas-3x2-1400.webp 1400w" sizes="(min-width: 900px) 600px, 100vw" width="1000" height="667" loading="lazy" decoding="async" alt="Caja con ocho cookies XL decoradas con confites rojos y verdes y hilos de chocolate blanco."></div>
+            <div class="producto__info">
+              <h3 class="producto__nombre">Box Cookies Navideñas</h3>
+              <p class="producto__medida">8 unidades</p>
+              <p class="producto__desc">New York Cookies XL en edición especial de Fiestas.</p>
+              <div class="producto__pie">
+                <div class="producto__precios"><p class="precio">$ 960</p></div>
+                <a class="btn btn--primary" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20encargar%20el%20Box%20Cookies%20Navide%C3%B1as%20(8%20unidades).%20Es%20para%20el%2024%2F12.%20%C2%BFLes%20queda%20cupo%3F" target="_blank" rel="noopener" data-encargar="box-cookies-navidenas" aria-label="Encargar Box Cookies Navideñas">Encargar</a>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
+    <!-- /build:promo -->
 
     <!-- 7. Cómo pedir -->
     <section class="section steps" id="como-pedir" aria-labelledby="pedir-titulo">
@@ -199,6 +379,7 @@
         <header class="section__head">
           <h2 id="pedir-titulo">Cómo pedir</h2>
         </header>
+        <!-- La lista ordenada ya anuncia la posición de cada paso; el número grande es solo visual (aria-hidden) y la lista no dibuja marcadores -->
         <ol class="steps__list">
           <li>
             <span class="steps__num" aria-hidden="true">1</span>
@@ -208,7 +389,7 @@
           <li>
             <span class="steps__num" aria-hidden="true">2</span>
             <h3>Escribinos</h3>
-            <p>Por WhatsApp al <a data-pedido="general" data-dato="wa-visible" href="https://wa.me/59899230778" target="_blank" rel="noopener">099 230 778</a> o por mensaje directo en <a data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">Instagram</a>, con <span data-dato="anticipacion">48 h</span> de anticipación.</p>
+            <p>Por WhatsApp al <a class="tap" data-pedido="general" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener"><span data-dato="wa-visible">099 230 778</span></a> o por mensaje directo en <a class="tap" data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">Instagram</a>, con <span data-dato="anticipacion">48 h</span> de anticipación.</p>
           </li>
           <li>
             <span class="steps__num" aria-hidden="true">3</span>
@@ -226,25 +407,60 @@
           <h2 id="entregas-titulo">Entregas y pagos</h2>
           <p>Si algo no figura acá, escribinos y te lo confirmamos al tomar tu pedido.</p>
         </header>
-        <dl class="info__list" data-info></dl>
+        <dl class="info__list">
+          <!-- build:entregas -->
+          <div class="info__item">
+            <dt>Anticipación</dt>
+            <dd><strong>48 horas</strong>Antes de la fecha de entrega que elijas.</dd>
+          </div>
+          <div class="info__item">
+            <dt>Envíos</dt>
+            <dd><strong>Montevideo y Ciudad de la Costa</strong>De lunes a sábado.</dd>
+          </div>
+          <div class="info__item info__item--pend">
+            <dt>Costo de envío</dt>
+            <dd><a class="tap" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener">Consultanos por WhatsApp</a> al encargar.</dd>
+          </div>
+          <div class="info__item">
+            <dt>Retiro</dt>
+            <dd><strong>De lunes a sábado</strong>Consultá el punto de retiro al encargar.</dd>
+          </div>
+          <div class="info__item info__item--pend">
+            <dt>Medios de pago</dt>
+            <dd><a class="tap" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener">Consultanos por WhatsApp</a> al hacer tu pedido.</dd>
+          </div>
+          <div class="info__item">
+            <dt>Pedidos</dt>
+            <dd><strong>WhatsApp 099 230 778</strong>O por mensaje directo en <a class="tap" href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">Instagram</a>.</dd>
+          </div>
+          <!-- /build:entregas -->
+        </dl>
       </div>
     </section>
 
-    <!-- 9. Instagram / fechas especiales -->
+    <!-- 9. Preguntas frecuentes (solo las que tienen respuesta) -->
+    <!-- build:preguntas -->
+    <!-- /build:preguntas -->
+
+    <!-- 10. Reseñas y prensa (solo si hay) -->
+    <!-- build:resenas -->
+    <!-- /build:resenas -->
+
+    <!-- 11. Instagram / fechas especiales -->
     <section class="section social" aria-labelledby="social-titulo">
       <div class="wrap social__inner">
         <div class="social__text">
           <h2 id="social-titulo">Seguinos en Instagram</h2>
-          <p>Durante el año armamos boxes para fechas como Pascua o el Día de la Madre, del Padre y del Niño. Los anunciamos primero en <a data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">@frederikgourmet</a>.</p>
+          <p>Durante el año armamos boxes para fechas como Pascua o el Día de la Madre, del Padre y del Niño. Los anunciamos primero en <a class="tap" data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">@frederikgourmet</a>.</p>
           <a class="btn btn--outline" data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ig"/></svg>
             Ver Instagram
           </a>
         </div>
         <ul class="social__fotos">
-          <li><img src="assets/img/ig-chimenea-400.webp" srcset="assets/img/ig-chimenea-400.webp 400w, assets/img/ig-chimenea-640.webp 640w, assets/img/ig-chimenea-800.webp 800w" sizes="(min-width: 900px) 20vw, 33vw" width="800" height="800" loading="lazy" alt="Tarta entera junto a la chimenea, con una copa de vino tinto y el gorro de cocina de Frederik Gourmet."></li>
-          <li><img src="assets/img/ig-cocineras-400.webp" srcset="assets/img/ig-cocineras-400.webp 400w, assets/img/ig-cocineras-640.webp 640w, assets/img/ig-cocineras-800.webp 800w" sizes="(min-width: 900px) 20vw, 33vw" width="800" height="800" loading="lazy" alt="Dos integrantes de Frederik Gourmet sonríen detrás de una mesa con tartas y el gorro de cocina de la marca."></li>
-          <li><img src="assets/img/ig-sirviendo-400.webp" srcset="assets/img/ig-sirviendo-400.webp 400w, assets/img/ig-sirviendo-640.webp 640w, assets/img/ig-sirviendo-800.webp 800w" sizes="(min-width: 900px) 20vw, 33vw" width="800" height="800" loading="lazy" alt="Una de las cocineras de Frederik Gourmet, con delantal de la marca, apoya una tarta recién horneada sobre la mesa."></li>
+          <li><img src="assets/img/ig-chimenea-400.webp" srcset="assets/img/ig-chimenea-400.webp 400w, assets/img/ig-chimenea-640.webp 640w, assets/img/ig-chimenea-800.webp 800w" sizes="(min-width: 900px) 20vw, 30vw" width="800" height="800" loading="lazy" alt="Tarta entera junto a la chimenea, con una copa de vino tinto y el gorro de cocina de Frederik Gourmet."></li>
+          <li><img src="assets/img/ig-cocineras-400.webp" srcset="assets/img/ig-cocineras-400.webp 400w, assets/img/ig-cocineras-640.webp 640w, assets/img/ig-cocineras-800.webp 800w" sizes="(min-width: 900px) 20vw, 30vw" width="800" height="800" loading="lazy" alt="Dos integrantes de Frederik Gourmet sonríen detrás de una mesa con tartas y el gorro de cocina de la marca."></li>
+          <li><img src="assets/img/ig-sirviendo-400.webp" srcset="assets/img/ig-sirviendo-400.webp 400w, assets/img/ig-sirviendo-640.webp 640w, assets/img/ig-sirviendo-800.webp 800w" sizes="(min-width: 900px) 20vw, 30vw" width="800" height="800" loading="lazy" alt="Una de las cocineras de Frederik Gourmet, con delantal de la marca, apoya una tarta recién horneada sobre la mesa."></li>
         </ul>
       </div>
     </section>
@@ -253,12 +469,12 @@
   <footer class="footer">
     <div class="wrap footer__inner">
       <div class="footer__brand">
-        <img src="assets/img/logo-crema.png" width="180" height="78" alt="Frederik Gourmet" loading="lazy">
+        <img src="assets/img/logo-crema.webp" width="180" height="78" alt="Frederik Gourmet" loading="lazy">
         <p>Tartas gourmet en <span data-dato="ubicacion">Montevideo, Uruguay</span></p>
       </div>
       <ul class="footer__links">
         <li data-solo-wa>
-          <a data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+          <a data-pedido="general" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
             WhatsApp <span data-dato="wa-visible">099 230 778</span>
           </a>
@@ -275,14 +491,17 @@
     </div>
   </footer>
 
-  <!-- Botón flotante (solo móvil; se oculta sobre el catálogo, el menú y el footer) -->
-  <a class="fab" data-pedido="general" data-fab href="https://wa.me/59899230778" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
-    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
-  </a>
+  <!-- Botón fijo de pedido (solo móvil; se oculta con un diálogo abierto) -->
+  <div class="barra-pedido">
+    <a class="btn btn--primary btn--block" data-pedido="general" href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+      Pedir por WhatsApp
+    </a>
+  </div>
 
   <!-- Diálogo de pedido: arma el mensaje y lo deja editable antes de abrir WhatsApp -->
   <dialog class="order" id="pedido" aria-labelledby="pedido-titulo">
-    <form method="dialog" class="order__form" data-form-pedido>
+    <form method="dialog" class="order__form" data-form-pedido novalidate>
       <header class="order__head">
         <p class="order__kicker">Tu pedido</p>
         <h2 id="pedido-titulo" data-pedido-nombre>Encargar</h2>
@@ -323,10 +542,10 @@
       <div class="field" data-campo-fecha>
         <label for="pedido-fecha">¿Para qué fecha? <span class="field__opt">(opcional)</span></label>
         <input id="pedido-fecha" type="date" data-pedido-fecha aria-describedby="pedido-fecha-ayuda">
-        <p class="field__help" id="pedido-fecha-ayuda" data-pedido-fecha-ayuda>Tomamos pedidos con <span data-dato="anticipacion">48 h</span> de anticipación.</p>
+        <p class="field__help" id="pedido-fecha-ayuda" data-pedido-fecha-ayuda aria-live="polite">Tomamos pedidos con <span data-dato="anticipacion">48 h</span> de anticipación, <span data-dato="dias">de lunes a sábado</span>.</p>
       </div>
 
-      <div class="field">
+      <div class="field" data-campo-mensaje>
         <label for="pedido-mensaje">Mensaje</label>
         <textarea id="pedido-mensaje" rows="5" data-pedido-mensaje aria-describedby="pedido-mensaje-ayuda"></textarea>
         <p class="field__help" id="pedido-mensaje-ayuda">Podés cambiarlo acá o en WhatsApp antes de enviarlo.</p>
@@ -334,7 +553,7 @@
 
       <div class="order__actions">
         <p class="order__precio" data-pedido-precio aria-live="polite" hidden></p>
-        <a class="btn btn--primary btn--lg btn--block" data-pedido-enviar href="#" target="_blank" rel="noopener">
+        <a class="btn btn--primary btn--lg btn--block" data-pedido="general" data-pedido-enviar href="https://wa.me/59899230778?text=Hola%2C%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
           <span data-pedido-enviar-texto>Abrir WhatsApp</span>
         </a>
@@ -351,7 +570,8 @@
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
   </svg>
 
-  <script src="assets/js/catalogo.js?v=17"></script>
-  <script src="assets/js/app.js?v=11"></script>
+  <script src="assets/js/catalogo.js?v=18"></script>
+  <script src="assets/js/pedido.js?v=1"></script>
+  <script src="assets/js/app.js?v=12"></script>
 </body>
 </html>
