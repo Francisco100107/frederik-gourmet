@@ -1,0 +1,6 @@
+.vercel
+.env*
+.claude/
+CLAUDE.md
+_deploy/
+fotos-para-editar/

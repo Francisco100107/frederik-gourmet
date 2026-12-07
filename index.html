@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Frederik Gourmet · Tartas gourmet en Montevideo</title>
+  <meta name="description" content="Tartas saladas gourmet grandes e individuales, en masa de harina 0000, mix de semillas o integral, y New York Cookies. Pedidos por WhatsApp con 48 horas de anticipación. Envíos a Montevideo y Ciudad de la Costa.">
+  <meta name="theme-color" content="#1F3A2E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Frederik Gourmet · Tartas gourmet, hechas en casa">
+  <meta property="og:description" content="Tartas saladas grandes e individuales. Pedidos por WhatsApp con 48 h de anticipación.">
+  <meta property="og:url" content="https://frederik-gourmet.vercel.app/">
+  <meta property="og:image" content="https://frederik-gourmet.vercel.app/assets/img/og-frederik.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:locale" content="es_UY">
+  <link rel="canonical" href="https://frederik-gourmet.vercel.app/">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" type="image/webp"
+        imagesrcset="assets/img/hero-mesa-tartas-4x3-640.webp 640w, assets/img/hero-mesa-tartas-4x3-960.webp 960w, assets/img/hero-mesa-tartas-4x3-1128.webp 1128w"
+        imagesizes="100vw" media="(max-width: 899px)">
+  <link rel="preload" as="image" type="image/webp"
+        imagesrcset="assets/img/hero-mesa-tartas-960.webp 960w, assets/img/hero-mesa-tartas-1440.webp 1440w, assets/img/hero-mesa-tartas-1860.webp 1860w"
+        imagesizes="100vw" media="(min-width: 900px)">
+  <link rel="stylesheet" href="assets/css/styles.css?v=16">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="topbar" role="note">
+    <p>
+      <span>Pedidos con <strong data-dato="anticipacion">48 h</strong> de anticipación</span>
+      <span class="topbar__sep" aria-hidden="true">·</span>
+      <span>Envíos a <span data-dato="zonas">Montevideo y Ciudad de la Costa</span></span>
+    </p>
+  </div>
+
+  <header class="header" id="inicio">
+    <div class="header__inner wrap">
+      <a class="header__logo" href="#inicio" aria-label="Frederik Gourmet, ir al inicio">
+        <img src="assets/img/logo-verde.png" width="180" height="78" alt="Frederik Gourmet">
+      </a>
+
+      <nav class="nav" aria-label="Secciones">
+        <ul>
+          <li><a href="#tartas">Tartas</a></li>
+          <li class="nav__extra"><a href="#sabores">Sabores</a></li>
+          <li><a href="#dulces">Cookies</a></li>
+          <li data-promo-link="navidad-2026"><a href="#navidad">Navidad</a></li>
+          <li><a href="#como-pedir">Cómo pedir</a></li>
+          <li><a href="#entregas">Entregas y pagos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--header" data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+          <span class="only-wide">Pedir por WhatsApp</span><span class="only-narrow">Pedir<span class="sr-only"> por WhatsApp</span></span>
+        </a>
+        <button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="menu-movil" data-abrir-menu>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-menu"/></svg>
+          <span class="sr-only">Abrir navegación</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="sheet" id="menu-movil" aria-label="Navegación">
+    <div class="sheet__bar" aria-hidden="true"></div>
+    <nav aria-label="Secciones (móvil)">
+      <ul class="sheet__list">
+        <li><a href="#tartas" data-cerrar>Tartas</a></li>
+        <li><a href="#sabores" data-cerrar>Menú de sabores</a></li>
+        <li><a href="#dulces" data-cerrar>New York Cookies</a></li>
+        <li data-promo-link="navidad-2026"><a href="#navidad" data-cerrar>Boxes navideños</a></li>
+        <li><a href="#como-pedir" data-cerrar>Cómo pedir</a></li>
+        <li><a href="#entregas" data-cerrar>Entregas y pagos</a></li>
+        <li><a data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--block" data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+      Pedir por WhatsApp
+    </a>
+    <button class="btn btn--ghost btn--block" type="button" data-cerrar>Cerrar</button>
+  </dialog>
+
+  <main id="contenido">
+    <!-- 1. Primera pantalla: la mesa con tartas y cookies a todo lo ancho, con la marca encima -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <figure class="hero__media">
+        <picture>
+          <source media="(max-width: 899px)" type="image/webp"
+                  srcset="assets/img/hero-mesa-tartas-4x3-640.webp 640w, assets/img/hero-mesa-tartas-4x3-960.webp 960w, assets/img/hero-mesa-tartas-4x3-1128.webp 1128w"
+                  sizes="100vw">
+          <img src="assets/img/hero-mesa-tartas-1440.webp"
+               srcset="assets/img/hero-mesa-tartas-960.webp 960w, assets/img/hero-mesa-tartas-1440.webp 1440w, assets/img/hero-mesa-tartas-1860.webp 1860w"
+               sizes="100vw" width="1860" height="846" fetchpriority="high"
+               alt="Tartas de Frederik Gourmet sobre una mesa de madera: adelante, una grande de queso azul, brócoli y almendras; al lado, individuales caprese y de cebollas caramelizadas, y un plato de cookies.">
+        </picture>
+      </figure>
+      <div class="hero__inner wrap">
+        <div class="hero__text">
+          <img class="hero__logo" src="assets/img/logo-crema.png" width="180" height="78" alt="Frederik Gourmet">
+          <h1 id="hero-titulo"><span>Tartas gourmet,</span> <span class="hero__trazo">hechas en casa.</span></h1>
+          <p class="hero__lead">Grandes para compartir o individuales, en masa de harina 0000, mix de semillas o integral. Encargá la tuya por WhatsApp.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--crema btn--lg" href="#tartas">Ver el menú</a>
+            <a class="btn btn--claro btn--lg" data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Las tres masas, con fotos reales -->
+    <section class="masas" aria-labelledby="masas-titulo">
+      <div class="wrap">
+        <h2 class="masas__titulo" id="masas-titulo">Tres masas, una para cada relleno</h2>
+        <ul class="masas__lista">
+          <li>
+            <figure>
+              <img src="assets/img/masa-0000-foto-480.webp" srcset="assets/img/masa-0000-foto-480.webp 480w, assets/img/masa-0000-foto-800.webp 800w, assets/img/masa-0000-foto-1200.webp 1200w" sizes="(min-width: 680px) 31vw, 100vw" width="800" height="800" loading="lazy" alt="Tarta caprese en masa de harina 0000, con tomates cherry y albahaca.">
+              <figcaption><strong>Harina 0000</strong><span data-masa-sabores="0000"></span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="assets/img/masa-semillas-foto-480.webp" srcset="assets/img/masa-semillas-foto-480.webp 480w, assets/img/masa-semillas-foto-800.webp 800w, assets/img/masa-semillas-foto-1200.webp 1200w" sizes="(min-width: 680px) 31vw, 100vw" width="800" height="800" loading="lazy" alt="Tarta en masa de mix de semillas, con queso fundido y cebollas caramelizadas.">
+              <figcaption><strong>Mix de semillas</strong><span data-masa-sabores="semillas"></span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="assets/img/masa-integral-foto-480.webp" srcset="assets/img/masa-integral-foto-480.webp 480w, assets/img/masa-integral-foto-800.webp 800w, assets/img/masa-integral-foto-1200.webp 1200w" sizes="(min-width: 680px) 31vw, 100vw" width="800" height="800" loading="lazy" alt="Tarta en masa integral, de borde alto, con relleno de espinaca y queso gratinado.">
+              <figcaption><strong>Integral</strong><span data-masa-sabores="integral"></span></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Catálogo: tartas -->
+    <section class="section catalog" id="tartas" aria-labelledby="tartas-titulo" data-seccion-categoria="tartas">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 id="tartas-titulo" data-cat-titulo="tartas">Tartas saladas gourmet</h2>
+          <p class="section__lead" data-cat-bajada="tartas"></p>
+        </header>
+        <div class="productos productos--tartas" data-categoria="tartas"></div>
+        <noscript>
+          <p class="noscript">Para ver el menú completo, escribinos por WhatsApp al 099 230 778 o visitá nuestro <a href="https://www.instagram.com/frederikgourmet/">Instagram</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- 4. Menú de sabores (sección verde) -->
+    <section class="carta catalog" id="sabores" aria-labelledby="sabores-titulo" hidden>
+      <div class="wrap">
+        <header class="carta__head">
+          <h2 id="sabores-titulo">Menú de sabores</h2>
+          <p>Todos se hacen en tamaño grande. Los que tienen la marca <span class="sabor__ind">Individual</span> también vienen en 12&nbsp;cm.</p>
+        </header>
+        <div class="carta__cols" data-sabores></div>
+      </div>
+    </section>
+
+    <!-- 5. Dulces -->
+    <section class="section catalog dulces" id="dulces" aria-labelledby="dulces-titulo" data-seccion-categoria="dulces">
+      <div class="wrap">
+        <h2 class="sr-only" id="dulces-titulo" data-cat-titulo="dulces">Algo dulce</h2>
+        <div class="productos productos--dulces" data-categoria="dulces"></div>
+      </div>
+    </section>
+
+    <!-- 6. Promoción vigente + boxes (sección verde) -->
+    <section class="section promo" id="navidad" aria-labelledby="navidad-titulo" data-promo="navidad-2026" hidden>
+      <div class="wrap">
+        <div class="promo__head">
+          <p class="promo__etiqueta" data-promo-etiqueta></p>
+          <h2 id="navidad-titulo" data-promo-titulo></h2>
+          <p class="promo__lead" data-promo-bajada></p>
+          <ul class="promo__conds" data-promo-condiciones></ul>
+        </div>
+        <div class="boxes" data-categoria="boxes"></div>
+      </div>
+    </section>
+
+    <!-- 7. Cómo pedir -->
+    <section class="section steps" id="como-pedir" aria-labelledby="pedir-titulo">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 id="pedir-titulo">Cómo pedir</h2>
+        </header>
+        <ol class="steps__list">
+          <li>
+            <span class="steps__num" aria-hidden="true">1</span>
+            <h3>Elegí</h3>
+            <p>El tamaño, el sabor y la masa de tu tarta, o nuestras New York Cookies. <span data-promo-texto="navidad-2026">En las Fiestas, también los boxes navideños.</span></p>
+          </li>
+          <li>
+            <span class="steps__num" aria-hidden="true">2</span>
+            <h3>Escribinos</h3>
+            <p>Por WhatsApp al <a data-pedido="general" data-dato="wa-visible" href="https://wa.me/59899230778" target="_blank" rel="noopener">099 230 778</a> o por mensaje directo en <a data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">Instagram</a>, con <span data-dato="anticipacion">48 h</span> de anticipación.</p>
+          </li>
+          <li>
+            <span class="steps__num" aria-hidden="true">3</span>
+            <h3>Recibí o retirá</h3>
+            <p>Enviamos a <span data-dato="zonas">Montevideo y Ciudad de la Costa</span>, o pasás a retirar. <span data-dato="dias-cap">De lunes a sábado</span>.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. Entregas y pagos -->
+    <section class="section info" id="entregas" aria-labelledby="entregas-titulo">
+      <div class="wrap info__inner">
+        <header class="info__head">
+          <h2 id="entregas-titulo">Entregas y pagos</h2>
+          <p>Si algo no figura acá, escribinos y te lo confirmamos al tomar tu pedido.</p>
+        </header>
+        <dl class="info__list" data-info></dl>
+      </div>
+    </section>
+
+    <!-- 9. Instagram / fechas especiales -->
+    <section class="section social" aria-labelledby="social-titulo">
+      <div class="wrap social__inner">
+        <div class="social__text">
+          <h2 id="social-titulo">Seguinos en Instagram</h2>
+          <p>Durante el año armamos boxes para fechas como Pascua o el Día de la Madre, del Padre y del Niño. Los anunciamos primero en <a data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">@frederikgourmet</a>.</p>
+          <a class="btn btn--outline" data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ig"/></svg>
+            Ver Instagram
+          </a>
+        </div>
+        <ul class="social__fotos">
+          <li><img src="assets/img/ig-chimenea-400.webp" srcset="assets/img/ig-chimenea-400.webp 400w, assets/img/ig-chimenea-640.webp 640w, assets/img/ig-chimenea-800.webp 800w" sizes="(min-width: 900px) 20vw, 33vw" width="800" height="800" loading="lazy" alt="Tarta entera junto a la chimenea, con una copa de vino tinto y el gorro de cocina de Frederik Gourmet."></li>
+          <li><img src="assets/img/ig-cocineras-400.webp" srcset="assets/img/ig-cocineras-400.webp 400w, assets/img/ig-cocineras-640.webp 640w, assets/img/ig-cocineras-800.webp 800w" sizes="(min-width: 900px) 20vw, 33vw" width="800" height="800" loading="lazy" alt="Dos integrantes de Frederik Gourmet sonríen detrás de una mesa con tartas y el gorro de cocina de la marca."></li>
+          <li><img src="assets/img/ig-sirviendo-400.webp" srcset="assets/img/ig-sirviendo-400.webp 400w, assets/img/ig-sirviendo-640.webp 640w, assets/img/ig-sirviendo-800.webp 800w" sizes="(min-width: 900px) 20vw, 33vw" width="800" height="800" loading="lazy" alt="Una de las cocineras de Frederik Gourmet, con delantal de la marca, apoya una tarta recién horneada sobre la mesa."></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <img src="assets/img/logo-crema.png" width="180" height="78" alt="Frederik Gourmet" loading="lazy">
+        <p>Tartas gourmet en <span data-dato="ubicacion">Montevideo, Uruguay</span></p>
+      </div>
+      <ul class="footer__links">
+        <li data-solo-wa>
+          <a data-pedido="general" href="https://wa.me/59899230778" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+            WhatsApp <span data-dato="wa-visible">099 230 778</span>
+          </a>
+        </li>
+        <li>
+          <a data-instagram href="https://www.instagram.com/frederikgourmet/" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ig"/></svg>
+            Instagram @frederikgourmet
+          </a>
+        </li>
+      </ul>
+      <p class="footer__note">Pedidos con <span data-dato="anticipacion">48 h</span> de anticipación. Envíos y retiros <span data-dato="dias">de lunes a sábado</span>.</p>
+      <p class="footer__copy">© <span data-anio>2026</span> Frederik Gourmet</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante (solo móvil; se oculta sobre el catálogo, el menú y el footer) -->
+  <a class="fab" data-pedido="general" data-fab href="https://wa.me/59899230778" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+  </a>
+
+  <!-- Diálogo de pedido: arma el mensaje y lo deja editable antes de abrir WhatsApp -->
+  <dialog class="order" id="pedido" aria-labelledby="pedido-titulo">
+    <form method="dialog" class="order__form" data-form-pedido>
+      <header class="order__head">
+        <p class="order__kicker">Tu pedido</p>
+        <h2 id="pedido-titulo" data-pedido-nombre>Encargar</h2>
+        <button class="order__close" type="button" data-cerrar aria-label="Cerrar">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg>
+        </button>
+      </header>
+
+      <fieldset class="field chips" data-campo-tamano hidden>
+        <legend>Tamaño</legend>
+        <div class="chips__row" data-pedido-tamano></div>
+      </fieldset>
+
+      <div class="field" data-campo-sabor hidden>
+        <label for="pedido-sabor">Sabor</label>
+        <select id="pedido-sabor" data-pedido-sabor></select>
+        <p class="field__help" data-pedido-sabor-detalle hidden></p>
+      </div>
+
+      <fieldset class="field chips" data-campo-masa hidden>
+        <legend>Masa</legend>
+        <div class="chips__row" data-pedido-masa></div>
+      </fieldset>
+
+      <label class="check" data-campo-sin hidden>
+        <input type="checkbox" data-pedido-sin>
+        <span data-pedido-sin-texto></span>
+      </label>
+
+      <fieldset class="field chips" data-campo-cantidad hidden>
+        <legend data-pedido-cantidad-label>Cantidad</legend>
+        <div class="chips__row" data-pedido-cantidad></div>
+        <p class="field__help" data-pedido-cantidad-ayuda></p>
+      </fieldset>
+
+      <p class="order__aviso" data-pedido-aviso hidden></p>
+
+      <div class="field" data-campo-fecha>
+        <label for="pedido-fecha">¿Para qué fecha? <span class="field__opt">(opcional)</span></label>
+        <input id="pedido-fecha" type="date" data-pedido-fecha aria-describedby="pedido-fecha-ayuda">
+        <p class="field__help" id="pedido-fecha-ayuda" data-pedido-fecha-ayuda>Tomamos pedidos con <span data-dato="anticipacion">48 h</span> de anticipación.</p>
+      </div>
+
+      <div class="field">
+        <label for="pedido-mensaje">Mensaje</label>
+        <textarea id="pedido-mensaje" rows="5" data-pedido-mensaje aria-describedby="pedido-mensaje-ayuda"></textarea>
+        <p class="field__help" id="pedido-mensaje-ayuda">Podés cambiarlo acá o en WhatsApp antes de enviarlo.</p>
+      </div>
+
+      <div class="order__actions">
+        <a class="btn btn--primary btn--lg btn--block" data-pedido-enviar href="#" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg>
+          <span data-pedido-enviar-texto>Abrir WhatsApp</span>
+        </a>
+        <button class="btn btn--ghost btn--block" type="button" data-cerrar>Seguir mirando</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Íconos -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M9.2 9.3c.3 2 1.6 3.6 3.6 4.4l1-.9 1.7.8"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+  </svg>
+
+  <script src="assets/js/catalogo.js?v=15"></script>
+  <script src="assets/js/app.js?v=10"></script>
+</body>
+</html>
